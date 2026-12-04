@@ -1,7 +1,6 @@
 import Hero from '../components/sections/Hero.jsx';
 import LatestNews from '../components/sections/LatestNews.jsx';
 import Achievements from '../components/sections/Achievements.jsx';
-import DonateBand from '../components/sections/DonateBand.jsx';
 import About from '../components/sections/About.jsx';
 import Partners from '../components/sections/Partners.jsx';
 
@@ -13,7 +12,6 @@ export default function LandingPage() {
       <Hero />
       <About />
       <LatestNews />
-      <DonateBand />
       <Achievements />
       
       

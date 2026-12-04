@@ -6,6 +6,7 @@ import ComingSoon from './pages/ComingSoon.jsx';
 import DocumentsPage from './pages/DocumentsPage.jsx';
 import BoardMembersPage from './pages/BoardMembersPage.jsx';
 import ExecutiveDirectorPage from './pages/ExecutiveDirectorPage.jsx';
+import OrgStructurePage from './pages/OrgStructurePage.jsx';
 
 // Every navbar link routes to a real path. For now all non-home routes render
 // <ComingSoon /> inside the shared <Layout>. Later, swap each `element` for the
@@ -20,7 +21,7 @@ export default function App() {
         <Route path="/about/general-assembly" element={<ComingSoon />} />
         <Route path="/about/board-members" element={<BoardMembersPage />} />
         <Route path="/about/executive-director" element={<ExecutiveDirectorPage />} />
-        <Route path="/about/organizational-structure" element={<ComingSoon />} />
+        <Route path="/about/organizational-structure" element={<OrgStructurePage />} />
         <Route path="/about/team" element={<ComingSoon />} />
         <Route path="/about/license-certificate" element={<DocumentsPage section="license" />} />
         <Route path="/about/commercial-register" element={<ComingSoon />} />
@@ -29,7 +30,7 @@ export default function App() {
         <Route path="/governance/bylaws" element={<DocumentsPage section="bylaws" />} />
         <Route path="/governance/board-minutes" element={<DocumentsPage section="boardMinutes" />} />
         <Route path="/governance/policies" element={<DocumentsPage section="policies" />} />
-        <Route path="/donate" element={<ComingSoon />} />
+        <Route path="/programs" element={<ComingSoon />} />
         <Route path="/centers" element={<ComingSoon />} />
         <Route path="/jobs" element={<ComingSoon />} />
         <Route path="/media" element={<ComingSoon />} />

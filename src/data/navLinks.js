@@ -26,6 +26,7 @@ export const navLinks = [
       { key: 'nav.governanceMenu.policies', path: '/governance/policies' },
     ],
   },
+  { key: 'nav.programs', path: '/programs' },
   { key: 'nav.jobs', path: '/jobs' },
   { key: 'nav.media', path: '/media' },
   { key: 'nav.satisfaction', path: '/satisfaction' },
